@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid76712",
+  "B": "/home/dev/feedback/uid76712",
+  "sha": "f33567ca0b8b108db4900f29789dcf043829dcab",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "libvips",
+    "repo": "libvips",
+    "sha": "f33567ca0b8b108db4900f29789dcf043829dcab"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "libvips",
+    "cloneUrl": "https://github.com/RobertaWilde/libvips.git"
+  },
+  "at": "2026-12-10T16:03:18.639Z"
+}

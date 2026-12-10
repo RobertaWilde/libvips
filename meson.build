@@ -798,3 +798,8 @@ endif
 if get_option('fuzz')
     subdir('fuzz')
 endif
+
+# Standalone secondary-encoding detection component with its own tests and
+# benchmark (security/secdetect).  Dependency-free C11; safe to build even
+# when the rest of libvips is configured with minimal options.
+subdir('security/secdetect')
